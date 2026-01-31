@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://junaid-ahmad.netlify.app/sitemap.xml
